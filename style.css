@@ -155,7 +155,7 @@ tr:nth-child(odd) {
 }
 
 @media screen and (width < 600px) {
-    nav > :nth-last-child(-n + 2) {
+    nav > :last-child {
         display: none;
     }
     nav {
